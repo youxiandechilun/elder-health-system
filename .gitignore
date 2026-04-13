@@ -1,0 +1,35 @@
+# === IDE ===
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+
+# === Java / Maven ===
+backend/target/
+*.class
+*.jar
+*.war
+*.log
+hs_err_pid*
+
+# === Node / Frontend ===
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+
+# === OS ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === Database ===
+database/
+
+# === Misc ===
+*.swp
+*.swo
+*~

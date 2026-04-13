@@ -1,0 +1,18 @@
+package com.elder.health.dto.activity;
+
+import lombok.Data;
+import java.time.LocalDateTime;
+
+@Data
+public class CreateActivityCmd {
+    private String title;
+    private String category;
+    private String content;
+    private LocalDateTime startTime;
+    private LocalDateTime endTime;
+    private String location;
+    private Long communityId;
+    private Integer capacity;
+    private Integer lateThresholdMinutes;
+    private Long createdBy;
+}
